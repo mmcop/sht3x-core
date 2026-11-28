@@ -1,0 +1,11 @@
+# Build outputs (CMake presets + CLion profiles)
+build/
+cmake-build-*/
+
+# CLion: CMake is the source of truth; only share run configurations
+.idea/*
+!.idea/runConfigurations/
+.run/
+
+# macOS
+.DS_Store
